@@ -1,0 +1,8 @@
+{
+  "editor.formatOnSave": true,
+  "files.autoSave": "onFocusChange",
+  "files.associations": {
+  "*.css": "tailwindcss",
+  "*.postcss": "tailwindcss"
+  }
+}
